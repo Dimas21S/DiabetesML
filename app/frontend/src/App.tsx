@@ -51,7 +51,7 @@ function App() {
   };
 
   return (
-    <div style={{ maxWidth: 500, margin: "50px auto" }}>
+    <div style={{ maxWidth: 500, margin: "50px auto", fontFamily: "Inter" }}>
       <h2>🩺 DiaPredict</h2>
 
       <TypeAnimation

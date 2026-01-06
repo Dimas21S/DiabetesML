@@ -16,11 +16,11 @@ def predict():
     features = np.array([
         data['pregnancies'],
         data['glucose'],
-        data['blood_pressure'],
-        data['skin_thickness'],
+        data['bloodPressure'],
+        data['skinThickness'],
         data['insulin'],
         data['bmi'],
-        data['dpf'],
+        data['diabetesPedigreeFunction'],
         data['age']
     ]).reshape(1, -1)
 
